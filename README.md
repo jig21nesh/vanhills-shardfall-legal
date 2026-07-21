@@ -1,11 +1,13 @@
-# Vanhills: Shardfall — Support and Legal
+# Legal pages for store listing
 
-Public pages for App Store Connect and Play Console.
+Live site: https://jig21nesh.github.io/vanhills-shardfall-legal/
 
-| Page | URL path |
-|------|----------|
-| Support | `/` |
-| Privacy Policy | `/privacy-policy.html` |
-| Terms and Conditions | `/terms-and-conditions.html` |
+| Field | URL |
+|-------|-----|
+| Support | https://jig21nesh.github.io/vanhills-shardfall-legal/ |
+| Privacy Policy | https://jig21nesh.github.io/vanhills-shardfall-legal/privacy-policy.html |
+| Terms | https://jig21nesh.github.io/vanhills-shardfall-legal/terms-and-conditions.html |
 
-Hosted with GitHub Pages.
+Support contact: jig2nesh@gmail.com
+
+Repo: https://github.com/jig21nesh/vanhills-shardfall-legal
